@@ -1,0 +1,11 @@
+# Private clipboard history
+/TempClip.txt
+/TempClip.txt.*
+*.tmp
+*.bak
+*.exe
+*.o
+*.obj
+*.pdb
+*.zip
+.vs/
